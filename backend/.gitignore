@@ -1,5 +1,15 @@
-.env 
+# Environment and secrets
+.env
+.env.local
+.env.development
+.env.production
+
+# Dependencies
 node_modules/
-uploads/
+
+# Build and output directories
 dist/
-.DS_Store       
+uploads/
+
+# OS / Editor junk
+.DS_Store
